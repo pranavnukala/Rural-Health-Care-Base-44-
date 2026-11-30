@@ -1,2 +1,24 @@
 # Rural-Health-Care-Base-44-
-I Built a Telemedicine App for Rural people. It allows rural patients to video/audio call doctors and get prescriptions online. Before consulting doctor in this app there is AI-based Symptom checker in which Users enter their symptoms, and the AI gives possible causes and whether they should see a doctor. 
+# Rural Health Care – AI-Powered Telemedicine Application
+
+## Overview
+Rural Health Care is an AI-assisted telemedicine application designed to improve healthcare accessibility for people in rural areas.
+
+The application enables patients to connect with doctors through audio and video consultations and receive prescriptions online.
+
+## Key Features
+- **AI-Based Symptom Checker:** Users enter their symptoms and receive possible causes and guidance on whether medical consultation is recommended.
+- **Online Doctor Consultation:** Patients can connect with doctors through audio and video calls.
+- **Digital Prescriptions:** Patients can receive prescriptions online after consultation.
+- **Rural Healthcare Accessibility:** Helps rural patients access healthcare services remotely.
+
+## Development Platform
+- Base44 – AI-powered no-code application development platform.
+
+## My Contribution
+- Designed and developed the application using Base44.
+- Created healthcare-related user workflows and application interfaces.
+- Integrated AI-assisted symptom-checking functionality through the platform.
+
+## Project Type
+AI-Assisted Healthcare | Telemedicine | No-Code Development
