@@ -12,6 +12,11 @@ The application enables patients to connect with doctors through audio and video
 - **Digital Prescriptions:** Patients can receive prescriptions online after consultation.
 - **Rural Healthcare Accessibility:** Helps rural patients access healthcare services remotely.
 
+  
+#### Live Demo
+
+[Click here to visit Rural Health Care Application](https://app--rural-care-982fc5e4.base44.app)
+
 ## Development Platform
 - Base44 – AI-powered no-code application development platform.
 
