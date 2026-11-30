@@ -1,4 +1,4 @@
-# Rural-Health-Care-Base-44-
+
 # Rural Health Care – AI-Powered Telemedicine Application
 
 ## Overview
